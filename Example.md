@@ -5,7 +5,7 @@ local TargetPlayer = nil
 local MetroLibrary = loadstring(game:HttpGet("https://github.com/piosterk/Metro-Library/raw/main/source.lua"))()
 
 local Window = MetroLibrary:Window({
-	Name = "Trollex Panel",
+	Name = "Metro Panel",
 	Size = UDim2.new(0, 450, 0, 350)
 })
 
